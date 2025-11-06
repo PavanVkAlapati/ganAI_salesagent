@@ -1,0 +1,201 @@
+product_id,name,description,type,price,rating,inventory,features,operating_system,model_year
+P1001,Apple Air 2021,Apple smartphone with AMOLED and optimized for iOS.,smartphone,685.9,4.9,30,AMOLED;Android;LCD,iOS,2021
+P1002,Xiaomi X 2019,Xiaomi smartphone with 256GB and optimized for Android.,smartphone,974.91,4.2,5,256GB;5G;IP68;OLED;iOS,Android,2019
+L1001,Dell X 2018,Dell laptop with 1TB SSD and optimized for Windows.,laptop,2217.97,4.4,30,1TB SSD;32GB RAM;512GB SSD;OLED,Windows,2018
+T1001,Amazon Plus 2025,Amazon tablet with 128GB and optimized for FireOS.,tablet,195.0,4.6,40,128GB;Android;OLED;WiFi,FireOS,2025
+H1001,JBL Max 2021,JBL audio with ANC and optimized for Firmware v1.2.,audio,140.82,3.8,15,ANC;LDAC;On-ear;USB-C,Firmware v1.2,2021
+H1002,JBL Z 2022,JBL audio with ANC and optimized for App Controlled.,audio,42.96,3.5,25,ANC;BT;Multipoint;On-ear;Spatial Audio,App Controlled,2022
+H1003,Samsung Z 2023,Samsung audio with ANC and optimized for App Controlled.,audio,117.12,3.9,20,ANC;BT;Multipoint;On-ear,App Controlled,2023
+L1002,MSI Air 2019,MSI laptop with 14in and optimized for Windows.,laptop,589.27,4.4,20,14in;16GB RAM;8GB RAM;MacOS;OLED;Retina,Windows,2019
+H1004,Bose Mini 2023,Bose audio with ANC and optimized for App Controlled.,audio,370.75,3.6,25,ANC;In-ear;On-ear,App Controlled,2023
+L1003,Acer Plus 2020,Acer laptop with 16GB RAM and optimized for Windows.,laptop,1345.05,3.5,40,16GB RAM;512GB SSD;8GB RAM;Retina,Windows,2020
+T1002,Samsung Prime 2023,Samsung tablet with 128GB and optimized for Android.,tablet,1074.82,4.0,5,128GB;256GB;Android;LCD;WiFi;iPadOS,Android,2023
+L1004,Acer Mini 2021,Acer laptop with 15in and optimized for Windows.,laptop,905.15,4.5,25,15in;16GB RAM;512GB SSD;8GB RAM;MacOS;Windows,Windows,2021
+H1005,Bose Plus 2022,Bose audio with 3.5mm and optimized for App Controlled.,audio,58.26,4.9,15,3.5mm;ANC;LDAC;Multipoint;Over-ear;USB-C,App Controlled,2022
+A1001,Anker Pro 2019,Anker accessory with BT and optimized for Firmware.,accessory,152.52,4.1,10,BT;Low Latency;MagSafe;PD 65W;RGB;USB-C,Firmware,2019
+T1003,Amazon X 2022,Amazon tablet with Cellular and optimized for FireOS.,tablet,345.28,5.0,30,Cellular;FaceID;OLED;WiFi,FireOS,2022
+P1003,Google Edge 2020,Google smartphone with 512GB and optimized for Android.,smartphone,712.7,4.9,30,512GB;5G;64GB;Android;iOS,Android,2020
+T1004,Samsung X 2019,Samsung tablet with 128GB and optimized for Android.,tablet,232.54,3.8,0,128GB;256GB;Cellular;FaceID;OLED;iPadOS,Android,2019
+T1005,Microsoft Pro 2023,Microsoft tablet with 128GB and optimized for Windows.,tablet,1117.1,4.6,25,128GB;Cellular;Keyboard Case;LCD;Stylus;WiFi,Windows,2023
+L1005,Apple Plus 2019,Apple laptop with 14in and optimized for MacOS.,laptop,1148.18,3.9,25,14in;16GB RAM;1TB SSD,MacOS,2019
+P1004,Motorola Max 2020,Motorola smartphone with 512GB and optimized for Android.,smartphone,584.16,3.7,0,512GB;Dual SIM;Wireless Charging,Android,2020
+L1006,HP X 2024,HP laptop with 1TB SSD and optimized for Windows.,laptop,2020.71,3.8,0,1TB SSD;32GB RAM;MacOS;OLED;Retina,Windows,2024
+A1002,Apple Prime 2023,Apple accessory with BT and optimized for N/A.,accessory,46.78,4.6,30,BT;Noise Reduction;PD 65W;Qi;USB-C,N/A,2023
+P1005,Google Pro 2021,Google smartphone with 5G and optimized for Android.,smartphone,295.26,4.0,5,5G;Dual SIM;IP68;LCD;OLED,Android,2021
+P1006,Samsung Ultra 2018,Samsung smartphone with 128GB and optimized for Android.,smartphone,1304.05,4.2,5,128GB;FaceID;LCD;OLED;Wireless Charging,Android,2018
+H1006,Samsung Neo 2021,Samsung audio with ANC and optimized for Firmware v1.2.,audio,213.15,4.0,30,ANC;LDAC;On-ear;Over-ear;Spatial Audio;USB-C,Firmware v1.2,2021
+P1007,Apple Prime 2024,Apple smartphone with 128GB and optimized for iOS.,smartphone,556.14,4.3,20,128GB;256GB;512GB;5G;FaceID,iOS,2024
+P1008,Apple Edge 2023,Apple smartphone with Android and optimized for iOS.,smartphone,1126.22,4.6,25,Android;FaceID;LCD;OLED;iOS,iOS,2023
+L1007,Acer Neo 2020,Acer laptop with 15in and optimized for Windows.,laptop,936.74,3.6,30,15in;16GB RAM;8GB RAM;Retina,Windows,2020
+L1008,MSI Ultra 2025,MSI laptop with 13in and optimized for Windows.,laptop,452.38,3.7,0,13in;14in;32GB RAM;MacOS;Windows,Windows,2025
+P1009,Apple Plus 2020,Apple smartphone with 256GB and optimized for iOS.,smartphone,816.98,4.3,30,256GB;512GB;FaceID,iOS,2020
+L1009,MSI Edge 2018,MSI laptop with 13in and optimized for Windows.,laptop,922.51,4.1,30,13in;15in;16GB RAM;8GB RAM;Retina;Windows,Windows,2018
+H1007,Sennheiser X 2025,Sennheiser audio with ANC and optimized for App Controlled.,audio,567.0,4.4,30,ANC;BT;In-ear;On-ear;Over-ear;Spatial Audio,App Controlled,2025
+T1006,Apple Mini 2018,Apple tablet with 128GB and optimized for iPadOS.,tablet,1216.75,4.7,25,128GB;Android;Keyboard Case;WiFi,iPadOS,2018
+P1010,Motorola Ultra 2020,Motorola smartphone with Dual SIM and optimized for Android.,smartphone,792.49,3.8,20,Dual SIM;IP68;MagSafe;OLED,Android,2020
+L1010,Lenovo Ultra 2021,Lenovo laptop with 13in and optimized for Windows.,laptop,1531.62,4.7,35,13in;14in;256GB SSD;MacOS;Windows,Windows,2021
+A1003,Apple Z 2023,Apple accessory with PD 65W and optimized for BT Controlled.,accessory,181.3,3.9,25,PD 65W;Qi;RGB,BT Controlled,2023
+H1008,Bose Air 2024,Bose audio with BT and optimized for Firmware v2.0.,audio,497.09,4.8,0,BT;In-ear;Multipoint;Over-ear;Spatial Audio;USB-C,Firmware v2.0,2024
+T1007,Microsoft Ultra 2019,Microsoft tablet with 256GB and optimized for Windows.,tablet,753.88,4.2,30,256GB;FaceID;OLED;iPadOS,Windows,2019
+L1011,HP Ultra 2021,HP laptop with 15in and optimized for Windows.,laptop,1107.99,4.9,15,15in;16GB RAM;32GB RAM;Retina;Touchscreen;Windows,Windows,2021
+T1008,Microsoft Pro 2022,Microsoft tablet with 128GB and optimized for Windows.,tablet,781.98,4.1,5,128GB;Cellular;OLED;iPadOS,Windows,2022
+P1011,Apple X 2020,Apple smartphone with 64GB and optimized for iOS.,smartphone,1450.18,3.9,20,64GB;IP68;MagSafe,iOS,2020
+L1012,ASUS Mini 2021,ASUS laptop with 32GB RAM and optimized for Windows.,laptop,709.98,5.0,15,32GB RAM;512GB SSD;MacOS;Retina,Windows,2021
+A1004,Logitech Pro 2019,Logitech accessory with Low Latency and optimized for N/A.,accessory,104.51,3.6,15,Low Latency;MagSafe;Noise Reduction,N/A,2019
+P1012,Google Max 2022,Google smartphone with 512GB and optimized for Android.,smartphone,1023.66,4.5,25,512GB;AMOLED;Android;Wireless Charging,Android,2022
+A1005,Samsung Pro 2019,Samsung accessory with Noise Reduction and optimized for Firmware.,accessory,196.27,3.9,30,Noise Reduction;PD 65W;Qi;RGB;USB-C,Firmware,2019
+T1009,Microsoft Max 2024,Microsoft tablet with 128GB and optimized for Windows.,tablet,561.5,3.9,35,128GB;OLED;WiFi,Windows,2024
+H1009,Sony Mini 2021,Sony audio with 3.5mm and optimized for App Controlled.,audio,393.09,4.5,25,3.5mm;ANC;In-ear;Multipoint;On-ear;USB-C,App Controlled,2021
+L1013,Dell Max 2020,Dell laptop with 13in and optimized for Windows.,laptop,2075.52,3.7,25,13in;15in;8GB RAM;MacOS;OLED;Touchscreen,Windows,2020
+H1010,Bose Ultra 2024,Bose audio with ANC and optimized for Firmware v2.0.,audio,61.83,4.4,30,ANC;BT;LDAC;On-ear;Spatial Audio,Firmware v2.0,2024
+H1011,Bose Plus 2018,Bose audio with 3.5mm and optimized for Firmware v2.0.,audio,437.24,4.7,15,3.5mm;BT;On-ear;Over-ear;USB-C,Firmware v2.0,2018
+H1012,Samsung X 2024,Samsung audio with BT and optimized for Firmware v2.0.,audio,136.65,4.5,20,BT;LDAC;Spatial Audio;USB-C,Firmware v2.0,2024
+L1014,Acer Air 2018,Acer laptop with 14in and optimized for Windows.,laptop,2158.19,4.5,30,14in;256GB SSD;8GB RAM;Touchscreen,Windows,2018
+H1013,Sennheiser Z 2019,Sennheiser audio with 3.5mm and optimized for Firmware v1.2.,audio,556.83,4.8,15,3.5mm;BT;In-ear;LDAC;On-ear;USB-C,Firmware v1.2,2019
+T1010,Microsoft Prime 2021,Microsoft tablet with Cellular and optimized for Windows.,tablet,333.7,5.0,25,Cellular;LCD;Stylus,Windows,2021
+H1014,Apple Mini 2019,Apple audio with In-ear and optimized for App Controlled.,audio,174.44,3.6,35,In-ear;LDAC;Multipoint,App Controlled,2019
+A1006,Logitech Edge 2022,Logitech accessory with BT and optimized for BT Controlled.,accessory,176.7,3.8,15,BT;Low Latency;MagSafe;PD 65W;RGB,BT Controlled,2022
+T1011,Lenovo Edge 2018,Lenovo tablet with 256GB and optimized for FireOS.,tablet,978.37,4.8,35,256GB;Android;Keyboard Case;OLED;Stylus;iPadOS,FireOS,2018
+A1007,Razer Neo 2021,Razer accessory with Low Latency and optimized for BT Controlled.,accessory,177.68,4.8,40,Low Latency;Noise Reduction;PD 65W;Qi;RGB;USB-C,BT Controlled,2021
+T1012,Lenovo Ultra 2021,Lenovo tablet with 256GB and optimized for Android.,tablet,1180.31,4.4,0,256GB;FaceID;OLED;iPadOS,Android,2021
+P1013,Apple Plus 2025,Apple smartphone with FaceID and optimized for iOS.,smartphone,1421.17,5.0,15,FaceID;IP68;OLED;iOS,iOS,2025
+A1008,Razer Prime 2021,Razer accessory with BT and optimized for N/A.,accessory,113.26,4.5,30,BT;Low Latency;Noise Reduction,N/A,2021
+L1015,ASUS Pro 2019,ASUS laptop with 15in and optimized for Windows.,laptop,768.44,3.5,20,15in;16GB RAM;32GB RAM;8GB RAM;OLED;Windows,Windows,2019
+P1014,Motorola Plus 2019,Motorola smartphone with 512GB and optimized for Android.,smartphone,1169.44,4.5,35,512GB;AMOLED;iOS,Android,2019
+A1009,Apple X 2023,Apple accessory with Low Latency and optimized for Firmware.,accessory,67.53,4.3,25,Low Latency;Noise Reduction;Qi;RGB,Firmware,2023
+T1013,Amazon Max 2025,Amazon tablet with 256GB and optimized for FireOS.,tablet,439.29,3.9,50,256GB;Keyboard Case;OLED,FireOS,2025
+T1014,Amazon Prime 2021,Amazon tablet with Cellular and optimized for FireOS.,tablet,698.49,4.9,20,Cellular;Keyboard Case;OLED,FireOS,2021
+L1016,HP Mini 2023,HP laptop with 14in and optimized for Windows.,laptop,1454.54,4.4,20,14in;15in;32GB RAM,Windows,2023
+L1017,Dell Edge 2020,Dell laptop with 14in and optimized for Windows.,laptop,882.39,4.2,25,14in;1TB SSD;512GB SSD;8GB RAM;OLED;Touchscreen,Windows,2020
+T1015,Amazon Edge 2018,Amazon tablet with 256GB and optimized for Android.,tablet,884.2,3.8,40,256GB;Android;Stylus,Android,2018
+T1016,Amazon Neo 2018,Amazon tablet with LCD and optimized for FireOS.,tablet,456.09,4.8,30,LCD;OLED;Stylus,FireOS,2018
+T1017,Microsoft Z 2021,Microsoft tablet with 256GB and optimized for Windows.,tablet,1215.13,4.1,50,256GB;Android;Keyboard Case;OLED;Stylus,Windows,2021
+P1015,OnePlus Mini 2024,OnePlus smartphone with 512GB and optimized for Android.,smartphone,1473.43,3.6,15,512GB;AMOLED;Android;FaceID;IP68;Wireless Charging,Android,2024
+P1016,OnePlus Z 2018,OnePlus smartphone with 256GB and optimized for Android.,smartphone,1305.48,4.0,10,256GB;Dual SIM;OLED,Android,2018
+L1018,MSI Neo 2020,MSI laptop with 13in and optimized for Windows.,laptop,1227.85,4.8,40,13in;8GB RAM;Retina;Touchscreen,Windows,2020
+L1019,Lenovo Mini 2023,Lenovo laptop with 8GB RAM and optimized for Windows.,laptop,603.07,4.4,50,8GB RAM;MacOS;Retina;Windows,Windows,2023
+H1015,Sony Neo 2018,Sony audio with ANC and optimized for App Controlled.,audio,181.33,3.9,15,ANC;BT;LDAC;Multipoint;Spatial Audio;USB-C,App Controlled,2018
+P1017,Apple Plus 2021,Apple smartphone with 5G and optimized for iOS.,smartphone,1105.12,4.6,20,5G;FaceID;IP68,iOS,2021
+L1020,Dell Max 2025,Dell laptop with 14in and optimized for Windows.,laptop,1021.67,4.1,15,14in;16GB RAM;256GB SSD;512GB SSD;OLED;Retina,Windows,2025
+H1016,Bose Z 2019,Bose audio with ANC and optimized for App Controlled.,audio,550.41,4.3,25,ANC;In-ear;Over-ear,App Controlled,2019
+P1018,Google Z 2024,Google smartphone with 256GB and optimized for Android.,smartphone,451.56,3.6,20,256GB;Android;LCD;OLED,Android,2024
+T1018,Samsung Ultra 2022,Samsung tablet with Android and optimized for FireOS.,tablet,1170.31,4.0,20,Android;Cellular;WiFi;iPadOS,FireOS,2022
+T1019,Amazon Prime 2023,Amazon tablet with Cellular and optimized for FireOS.,tablet,642.01,4.5,15,Cellular;FaceID;LCD;WiFi,FireOS,2023
+A1010,Anker Edge 2023,Anker accessory with BT and optimized for N/A.,accessory,112.1,3.9,25,BT;Noise Reduction;PD 65W;RGB,N/A,2023
+T1020,Lenovo Z 2025,Lenovo tablet with Android and optimized for Android.,tablet,421.79,3.6,15,Android;Keyboard Case;LCD;OLED;Stylus,Android,2025
+P1019,Google Neo 2021,Google smartphone with 256GB and optimized for Android.,smartphone,364.18,4.3,30,256GB;512GB;Dual SIM;IP68;MagSafe;iOS,Android,2021
+H1017,Sony Neo 2023,Sony audio with 3.5mm and optimized for Firmware v2.0.,audio,579.54,4.2,35,3.5mm;Multipoint;On-ear;Over-ear;Spatial Audio;USB-C,Firmware v2.0,2023
+T1021,Lenovo X 2018,Lenovo tablet with 256GB and optimized for FireOS.,tablet,750.68,4.3,25,256GB;Android;Cellular;FaceID;Keyboard Case;LCD,FireOS,2018
+T1022,Samsung Neo 2025,Samsung tablet with Cellular and optimized for FireOS.,tablet,284.31,5.0,30,Cellular;FaceID;Keyboard Case;OLED;WiFi,FireOS,2025
+L1021,HP Prime 2023,HP laptop with 16GB RAM and optimized for Windows.,laptop,2068.89,3.9,20,16GB RAM;32GB RAM;8GB RAM;Touchscreen;Windows,Windows,2023
+T1023,Lenovo Mini 2025,Lenovo tablet with 256GB and optimized for Android.,tablet,422.51,3.8,5,256GB;Android;OLED;WiFi;iPadOS,Android,2025
+H1018,Sony X 2020,Sony audio with Multipoint and optimized for Firmware v2.0.,audio,428.75,4.1,10,Multipoint;On-ear;Spatial Audio,Firmware v2.0,2020
+T1024,Microsoft Z 2022,Microsoft tablet with 256GB and optimized for Windows.,tablet,646.55,3.9,5,256GB;Cellular;OLED,Windows,2022
+L1022,HP Max 2022,HP laptop with 13in and optimized for Windows.,laptop,1785.41,3.9,50,13in;15in;1TB SSD;32GB RAM;Retina,Windows,2022
+P1020,Apple X 2022,Apple smartphone with 512GB and optimized for iOS.,smartphone,1053.24,4.2,30,512GB;AMOLED;Android;Dual SIM;OLED,iOS,2022
+P1021,Motorola Air 2025,Motorola smartphone with 128GB and optimized for Android.,smartphone,521.05,4.0,30,128GB;512GB;MagSafe,Android,2025
+L1023,Apple Air 2025,Apple laptop with 14in and optimized for MacOS.,laptop,1116.95,3.6,5,14in;16GB RAM;8GB RAM;MacOS,MacOS,2025
+P1022,Motorola Prime 2018,Motorola smartphone with AMOLED and optimized for Android.,smartphone,1311.1,4.6,20,AMOLED;IP68;MagSafe;iOS,Android,2018
+H1019,Sony Plus 2019,Sony audio with 3.5mm and optimized for App Controlled.,audio,466.48,4.7,15,3.5mm;LDAC;Multipoint;On-ear,App Controlled,2019
+A1011,Razer Neo 2022,Razer accessory with Low Latency and optimized for BT Controlled.,accessory,91.43,4.1,25,Low Latency;MagSafe;Qi,BT Controlled,2022
+P1023,Motorola Ultra 2021,Motorola smartphone with 64GB and optimized for Android.,smartphone,1351.68,3.9,0,64GB;Dual SIM;LCD;MagSafe;OLED,Android,2021
+L1024,Dell Max 2019,Dell laptop with 13in and optimized for Windows.,laptop,1455.59,4.8,30,13in;15in;16GB RAM;256GB SSD;512GB SSD;8GB RAM,Windows,2019
+H1020,Sony Plus 2022,Sony audio with ANC and optimized for App Controlled.,audio,383.88,4.9,40,ANC;In-ear;LDAC;Over-ear;Spatial Audio;USB-C,App Controlled,2022
+T1025,Samsung Edge 2019,Samsung tablet with 128GB and optimized for Android.,tablet,814.36,4.9,25,128GB;256GB;FaceID;OLED,Android,2019
+P1024,Apple Max 2022,Apple smartphone with 512GB and optimized for iOS.,smartphone,944.38,3.7,35,512GB;64GB;Android;IP68;MagSafe,iOS,2022
+P1025,OnePlus Air 2024,OnePlus smartphone with 512GB and optimized for Android.,smartphone,1422.9,4.1,50,512GB;64GB;FaceID;Wireless Charging,Android,2024
+A1012,Anker Z 2018,Anker accessory with Low Latency and optimized for Firmware.,accessory,48.27,3.9,10,Low Latency;MagSafe;Qi;RGB,Firmware,2018
+P1026,Apple Plus 2018,Apple smartphone with 64GB and optimized for iOS.,smartphone,222.69,3.6,30,64GB;Dual SIM;iOS,iOS,2018
+T1026,Apple Max 2025,Apple tablet with 128GB and optimized for iPadOS.,tablet,896.2,4.1,30,128GB;FaceID;Keyboard Case;OLED,iPadOS,2025
+T1027,Amazon Prime 2025,Amazon tablet with Cellular and optimized for FireOS.,tablet,1081.93,3.9,5,Cellular;Keyboard Case;LCD,FireOS,2025
+H1021,JBL Prime 2019,JBL audio with 3.5mm and optimized for App Controlled.,audio,234.07,4.9,0,3.5mm;Over-ear;USB-C,App Controlled,2019
+A1013,Logitech Prime 2024,Logitech accessory with BT and optimized for Firmware.,accessory,161.66,3.9,10,BT;Noise Reduction;USB-C,Firmware,2024
+H1022,JBL Ultra 2024,JBL audio with ANC and optimized for App Controlled.,audio,357.37,4.4,30,ANC;BT;LDAC;Multipoint;On-ear;Spatial Audio,App Controlled,2024
+H1023,Apple Neo 2025,Apple audio with BT and optimized for Firmware v1.2.,audio,247.33,4.7,15,BT;In-ear;On-ear;Spatial Audio,Firmware v1.2,2025
+H1024,Sennheiser Neo 2019,Sennheiser audio with BT and optimized for Firmware v1.2.,audio,353.65,3.9,30,BT;In-ear;On-ear;Over-ear;Spatial Audio,Firmware v1.2,2019
+T1028,Amazon Ultra 2021,Amazon tablet with 128GB and optimized for FireOS.,tablet,1011.82,3.7,40,128GB;Cellular;Keyboard Case;iPadOS,FireOS,2021
+H1025,Apple Air 2024,Apple audio with In-ear and optimized for Firmware v1.2.,audio,317.07,4.1,15,In-ear;LDAC;Multipoint;On-ear;Spatial Audio,Firmware v1.2,2024
+A1014,Belkin Z 2020,Belkin accessory with BT and optimized for Firmware.,accessory,82.95,3.5,40,BT;Low Latency;MagSafe;PD 65W;Qi;USB-C,Firmware,2020
+H1026,Apple Z 2025,Apple audio with 3.5mm and optimized for App Controlled.,audio,237.75,4.9,30,3.5mm;In-ear;LDAC;Multipoint;Over-ear;Spatial Audio,App Controlled,2025
+A1015,Razer Mini 2021,Razer accessory with BT and optimized for N/A.,accessory,117.95,4.4,20,BT;Noise Reduction;PD 65W;Qi;RGB,N/A,2021
+H1027,Samsung Neo 2024,Samsung audio with 3.5mm and optimized for Firmware v1.2.,audio,376.37,4.3,10,3.5mm;Over-ear;Spatial Audio,Firmware v1.2,2024
+L1025,Acer Z 2023,Acer laptop with 14in and optimized for Windows.,laptop,2061.32,4.7,5,14in;16GB RAM;MacOS;Windows,Windows,2023
+T1029,Amazon Pro 2020,Amazon tablet with 128GB and optimized for FireOS.,tablet,1268.87,5.0,5,128GB;Cellular;Keyboard Case;Stylus;iPadOS,FireOS,2020
+H1028,Apple Edge 2019,Apple audio with 3.5mm and optimized for App Controlled.,audio,536.11,4.0,5,3.5mm;LDAC;Multipoint;On-ear;Over-ear;USB-C,App Controlled,2019
+P1027,Motorola Ultra 2021,Motorola smartphone with 64GB and optimized for Android.,smartphone,1093.44,4.8,35,64GB;Dual SIM;LCD;MagSafe,Android,2021
+P1028,OnePlus Ultra 2019,OnePlus smartphone with 512GB and optimized for Android.,smartphone,308.34,4.6,5,512GB;64GB;AMOLED;Android,Android,2019
+P1029,Apple Mini 2018,Apple smartphone with 128GB and optimized for iOS.,smartphone,1358.47,3.7,25,128GB;256GB;64GB;FaceID,iOS,2018
+L1026,Dell X 2024,Dell laptop with 14in and optimized for Windows.,laptop,2470.94,4.1,20,14in;15in;1TB SSD;256GB SSD;512GB SSD;Windows,Windows,2024
+T1030,Amazon Z 2021,Amazon tablet with 128GB and optimized for FireOS.,tablet,405.92,4.9,25,128GB;256GB;Android;Keyboard Case;LCD;iPadOS,FireOS,2021
+A1016,Logitech Prime 2018,Logitech accessory with MagSafe and optimized for N/A.,accessory,80.49,3.6,30,MagSafe;Noise Reduction;Qi;RGB,N/A,2018
+P1030,OnePlus Mini 2022,OnePlus smartphone with 256GB and optimized for Android.,smartphone,1115.61,3.9,15,256GB;64GB;Android;Dual SIM,Android,2022
+A1017,Logitech Plus 2024,Logitech accessory with BT and optimized for BT Controlled.,accessory,102.6,3.5,20,BT;Noise Reduction;PD 65W;USB-C,BT Controlled,2024
+H1029,Apple Air 2022,Apple audio with 3.5mm and optimized for App Controlled.,audio,453.95,4.7,35,3.5mm;BT;In-ear;Multipoint;Spatial Audio,App Controlled,2022
+P1031,Motorola Neo 2022,Motorola smartphone with 128GB and optimized for Android.,smartphone,1168.86,4.4,50,128GB;IP68;LCD;MagSafe;iOS,Android,2022
+L1027,ASUS Plus 2022,ASUS laptop with 1TB SSD and optimized for Windows.,laptop,1402.2,3.6,25,1TB SSD;512GB SSD;Windows,Windows,2022
+L1028,ASUS Ultra 2018,ASUS laptop with 16GB RAM and optimized for Windows.,laptop,2421.77,3.5,50,16GB RAM;Retina;Windows,Windows,2018
+P1032,Motorola Mini 2020,Motorola smartphone with 128GB and optimized for Android.,smartphone,618.49,3.6,40,128GB;256GB;64GB;AMOLED;Android;OLED,Android,2020
+L1029,Dell X 2023,Dell laptop with 15in and optimized for Windows.,laptop,553.97,4.3,50,15in;32GB RAM;MacOS;Retina,Windows,2023
+H1030,Sennheiser Air 2023,Sennheiser audio with ANC and optimized for Firmware v1.2.,audio,132.08,3.8,15,ANC;Multipoint;Spatial Audio,Firmware v1.2,2023
+L1030,MSI Prime 2024,MSI laptop with 32GB RAM and optimized for Windows.,laptop,1716.87,4.4,40,32GB RAM;MacOS;Windows,Windows,2024
+H1031,Sony Edge 2018,Sony audio with ANC and optimized for Firmware v2.0.,audio,551.54,4.9,5,ANC;In-ear;LDAC;On-ear,Firmware v2.0,2018
+H1032,Apple Edge 2023,Apple audio with ANC and optimized for Firmware v2.0.,audio,294.17,4.4,15,ANC;BT;In-ear;On-ear;Spatial Audio;USB-C,Firmware v2.0,2023
+T1031,Samsung Prime 2019,Samsung tablet with Cellular and optimized for Android.,tablet,885.81,4.1,10,Cellular;Keyboard Case;OLED;Stylus;WiFi;iPadOS,Android,2019
+P1033,Google Neo 2019,Google smartphone with AMOLED and optimized for Android.,smartphone,300.06,5.0,50,AMOLED;LCD;OLED;Wireless Charging,Android,2019
+A1018,Razer Mini 2024,Razer accessory with BT and optimized for N/A.,accessory,15.14,3.9,20,BT;MagSafe;RGB,N/A,2024
+A1019,Samsung Edge 2022,Samsung accessory with MagSafe and optimized for N/A.,accessory,139.1,3.7,40,MagSafe;RGB;USB-C,N/A,2022
+A1020,Razer Plus 2023,Razer accessory with MagSafe and optimized for BT Controlled.,accessory,187.7,4.1,25,MagSafe;PD 65W;RGB,BT Controlled,2023
+H1033,Sony Edge 2022,Sony audio with ANC and optimized for Firmware v1.2.,audio,273.22,4.9,35,ANC;On-ear;Spatial Audio,Firmware v1.2,2022
+L1031,ASUS Prime 2018,ASUS laptop with 13in and optimized for Windows.,laptop,745.15,4.1,30,13in;OLED;Touchscreen;Windows,Windows,2018
+L1032,MSI Z 2021,MSI laptop with 14in and optimized for Windows.,laptop,2472.28,3.7,25,14in;256GB SSD;32GB RAM;OLED;Windows,Windows,2021
+L1033,MSI Plus 2023,MSI laptop with 15in and optimized for Windows.,laptop,1224.28,4.7,25,15in;256GB SSD;Windows,Windows,2023
+P1034,Google Max 2020,Google smartphone with 5G and optimized for Android.,smartphone,808.3,4.1,15,5G;64GB;AMOLED;OLED;Wireless Charging;iOS,Android,2020
+L1034,Apple Mini 2021,Apple laptop with 13in and optimized for MacOS.,laptop,557.25,4.5,25,13in;256GB SSD;Touchscreen,MacOS,2021
+L1035,HP Pro 2020,HP laptop with 1TB SSD and optimized for Windows.,laptop,2491.94,4.3,30,1TB SSD;32GB RAM;8GB RAM,Windows,2020
+P1035,Xiaomi Ultra 2025,Xiaomi smartphone with 128GB and optimized for Android.,smartphone,1183.21,4.1,10,128GB;512GB;iOS,Android,2025
+T1032,Microsoft Ultra 2025,Microsoft tablet with 256GB and optimized for Windows.,tablet,280.12,4.9,25,256GB;FaceID;OLED;WiFi,Windows,2025
+A1021,Apple Pro 2018,Apple accessory with BT and optimized for Firmware.,accessory,175.86,4.6,0,BT;Low Latency;Noise Reduction;RGB;USB-C,Firmware,2018
+A1022,Anker Ultra 2023,Anker accessory with MagSafe and optimized for BT Controlled.,accessory,30.58,4.5,25,MagSafe;Noise Reduction;PD 65W;USB-C,BT Controlled,2023
+T1033,Microsoft Mini 2024,Microsoft tablet with Android and optimized for Windows.,tablet,1101.7,4.0,35,Android;FaceID;Keyboard Case;OLED;Stylus;iPadOS,Windows,2024
+A1023,Anker Ultra 2021,Anker accessory with BT and optimized for Firmware.,accessory,115.58,4.8,20,BT;Low Latency;MagSafe;Noise Reduction;PD 65W;RGB,Firmware,2021
+A1024,Apple Ultra 2023,Apple accessory with Low Latency and optimized for Firmware.,accessory,100.21,4.1,30,Low Latency;MagSafe;Noise Reduction;RGB,Firmware,2023
+L1036,ASUS Neo 2019,ASUS laptop with 14in and optimized for Windows.,laptop,1877.57,3.8,5,14in;1TB SSD;8GB RAM;MacOS;Touchscreen;Windows,Windows,2019
+L1037,Acer Pro 2023,Acer laptop with 14in and optimized for Windows.,laptop,2457.97,4.4,25,14in;1TB SSD;512GB SSD;8GB RAM;Touchscreen,Windows,2023
+P1036,Google Z 2022,Google smartphone with 128GB and optimized for Android.,smartphone,767.72,4.9,15,128GB;IP68;OLED;Wireless Charging,Android,2022
+L1038,Dell Prime 2025,Dell laptop with 14in and optimized for Windows.,laptop,1345.91,4.9,15,14in;32GB RAM;OLED;Touchscreen,Windows,2025
+H1034,Sony Air 2021,Sony audio with 3.5mm and optimized for Firmware v1.2.,audio,521.92,4.9,5,3.5mm;BT;In-ear;LDAC;Over-ear;USB-C,Firmware v1.2,2021
+L1039,HP Air 2023,HP laptop with 13in and optimized for Windows.,laptop,2167.39,4.7,5,13in;15in;Touchscreen,Windows,2023
+L1040,Acer Prime 2024,Acer laptop with 13in and optimized for Windows.,laptop,2457.07,4.2,15,13in;14in;15in;1TB SSD;512GB SSD,Windows,2024
+P1037,Xiaomi X 2021,Xiaomi smartphone with 128GB and optimized for Android.,smartphone,952.54,4.0,25,128GB;256GB;512GB;AMOLED;MagSafe,Android,2021
+H1035,JBL Mini 2019,JBL audio with 3.5mm and optimized for App Controlled.,audio,110.71,3.7,5,3.5mm;BT;In-ear;LDAC;Multipoint;Over-ear,App Controlled,2019
+P1038,Google Neo 2024,Google smartphone with 256GB and optimized for Android.,smartphone,433.09,4.5,20,256GB;512GB;64GB;IP68;LCD;MagSafe,Android,2024
+T1034,Apple Mini 2024,Apple tablet with Android and optimized for iPadOS.,tablet,683.54,4.5,10,Android;Cellular;Keyboard Case;OLED,iPadOS,2024
+P1039,Samsung Edge 2018,Samsung smartphone with 5G and optimized for Android.,smartphone,490.0,4.7,15,5G;64GB;FaceID;LCD,Android,2018
+L1041,MSI Air 2022,MSI laptop with 13in and optimized for Windows.,laptop,770.72,3.6,5,13in;14in;Touchscreen,Windows,2022
+A1025,Apple Edge 2020,Apple accessory with BT and optimized for BT Controlled.,accessory,76.64,4.8,5,BT;MagSafe;PD 65W;Qi,BT Controlled,2020
+T1035,Lenovo Ultra 2024,Lenovo tablet with Stylus and optimized for FireOS.,tablet,936.76,3.6,30,Stylus;WiFi;iPadOS,FireOS,2024
+P1040,Google Z 2024,Google smartphone with 256GB and optimized for Android.,smartphone,1093.12,4.3,10,256GB;64GB;Android;Dual SIM;FaceID;IP68,Android,2024
+P1041,OnePlus Pro 2023,OnePlus smartphone with AMOLED and optimized for Android.,smartphone,278.4,3.9,35,AMOLED;IP68;iOS,Android,2023
+A1026,Apple Mini 2019,Apple accessory with BT and optimized for Firmware.,accessory,122.48,5.0,25,BT;Low Latency;MagSafe;Noise Reduction;PD 65W;USB-C,Firmware,2019
+T1036,Apple Edge 2022,Apple tablet with 128GB and optimized for iPadOS.,tablet,695.89,4.4,20,128GB;256GB;LCD;OLED;WiFi;iPadOS,iPadOS,2022
+P1042,Motorola X 2021,Motorola smartphone with 128GB and optimized for Android.,smartphone,1135.67,3.6,5,128GB;Dual SIM;FaceID;MagSafe;iOS,Android,2021
+L1042,Dell Ultra 2020,Dell laptop with 15in and optimized for Windows.,laptop,1897.03,4.8,25,15in;1TB SSD;256GB SSD;OLED;Retina,Windows,2020
+P1043,Samsung Prime 2025,Samsung smartphone with 512GB and optimized for Android.,smartphone,238.61,4.8,20,512GB;FaceID;IP68;MagSafe;iOS,Android,2025
+T1037,Microsoft Mini 2023,Microsoft tablet with 128GB and optimized for Windows.,tablet,412.69,3.9,20,128GB;Android;Cellular;Keyboard Case,Windows,2023
+A1027,Apple Air 2022,Apple accessory with MagSafe and optimized for Firmware.,accessory,116.15,4.8,5,MagSafe;Noise Reduction;Qi;USB-C,Firmware,2022
+A1028,Razer Pro 2018,Razer accessory with Low Latency and optimized for BT Controlled.,accessory,31.75,4.8,25,Low Latency;MagSafe;Noise Reduction;Qi;RGB;USB-C,BT Controlled,2018
+T1038,Amazon Neo 2018,Amazon tablet with 256GB and optimized for Android.,tablet,544.47,4.5,20,256GB;Android;FaceID;Keyboard Case;LCD;OLED,Android,2018
+P1044,OnePlus Ultra 2023,OnePlus smartphone with Android and optimized for Android.,smartphone,897.24,4.4,30,Android;OLED;Wireless Charging,Android,2023
+L1043,Apple Plus 2025,Apple laptop with 15in and optimized for MacOS.,laptop,1584.36,4.1,15,15in;16GB RAM;256GB SSD;32GB RAM;Touchscreen;Windows,MacOS,2025
+H1036,JBL Edge 2024,JBL audio with BT and optimized for Firmware v1.2.,audio,400.71,4.4,20,BT;Multipoint;USB-C,Firmware v1.2,2024
+H1037,Sony X 2024,Sony audio with In-ear and optimized for Firmware v2.0.,audio,224.0,4.9,0,In-ear;Multipoint;Over-ear,Firmware v2.0,2024
+P1045,Motorola Prime 2020,Motorola smartphone with 128GB and optimized for Android.,smartphone,397.72,3.9,10,128GB;64GB;Android;Dual SIM;MagSafe,Android,2020
+A1029,Belkin Z 2019,Belkin accessory with BT and optimized for BT Controlled.,accessory,25.7,4.7,5,BT;Noise Reduction;Qi,BT Controlled,2019
+H1038,Bose Prime 2019,Bose audio with 3.5mm and optimized for Firmware v1.2.,audio,83.93,4.3,20,3.5mm;BT;LDAC;Over-ear;Spatial Audio;USB-C,Firmware v1.2,2019
+L1044,HP Neo 2021,HP laptop with 14in and optimized for Windows.,laptop,2493.24,4.8,25,14in;15in;OLED;Retina;Windows,Windows,2021
+P1046,Motorola X 2018,Motorola smartphone with 128GB and optimized for Android.,smartphone,1324.16,4.7,15,128GB;AMOLED;Android;Dual SIM;IP68;iOS,Android,2018
+A1030,Belkin Max 2020,Belkin accessory with BT and optimized for Firmware.,accessory,146.35,4.7,30,BT;Low Latency;MagSafe;RGB;USB-C,Firmware,2020
+L1045,Lenovo Z 2022,Lenovo laptop with 16GB RAM and optimized for Windows.,laptop,1599.39,3.9,30,16GB RAM;1TB SSD;OLED;Windows,Windows,2022
+T1039,Samsung Air 2025,Samsung tablet with 128GB and optimized for FireOS.,tablet,1261.55,4.6,10,128GB;256GB;FaceID;Keyboard Case;LCD;Stylus,FireOS,2025
+T1040,Microsoft Edge 2020,Microsoft tablet with 128GB and optimized for Windows.,tablet,412.62,3.7,25,128GB;256GB;Android;LCD;OLED;WiFi,Windows,2020
+A1031,Logitech X 2019,Logitech accessory with MagSafe and optimized for N/A.,accessory,25.59,4.3,40,MagSafe;PD 65W;USB-C,N/A,2019
